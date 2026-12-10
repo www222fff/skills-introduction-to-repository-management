@@ -1,0 +1,24 @@
+# Python and local credentials
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+.env
+venv/
+.venv
+
+# Local editors
+.vscode/
+.idea/
+
+# Development and testing
+instance/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating system files
+.DS_Store
+Thumbs.db
